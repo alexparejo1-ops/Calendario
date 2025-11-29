@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calendarios Equipos 2026</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin: 0;
+        padding: 20px;
+        background-color: #121212;
+        color: #f1f1f1;
+    }
+    h1 {
+        color: #ffffff;
+        margin-bottom: 20px;
+    }
+    .buttons {
+        margin: 20px 0;
+    }
+    button {
+        padding: 12px 20px;
+        margin: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        border: none;
+        border-radius: 6px;
+        background-color: #1f1f1f;
+        color: #f1f1f1;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+        transition: background 0.3s, transform 0.2s;
+    button:hover {
+        background-color: #333333;
+        transform: scale(1.05);
+    }
+    img {
+        max-width: 95%;
+        height: auto;
+        display: none;
+        margin-top: 20px;
+        border: 3px solid #333;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.7);
+        transition: opacity 0.5s ease;
+    }
+    .visible {
+        display: block;
+        opacity: 1;
+    }
+</style>
+</head>
+<body>
+<h1>Calendarios Equipos 2026</h1>
+<div class="buttons">
+    <button onclick="mostrarImagen(1)">Equipo 1</button>
+    <button onclick="mostrarImagen(2)">Equipo 2</button>
+    <button onclick="mostrarImagen(3)">Equipo 3</button>
+</div>
+
+<img id="img1" src="Equipo 1_page-0001.jpg" alt="Calendario01.jpg"Equipo 3_page-000tion mostrarImagen(num) {
+    const imgs = document.querySelectorAll('img');
+    imgs.forEach(img => img.classList.remove('visible'));
+    document.getElementById('img' + num).classList.add('visible');
+}
+</script>
+</body>
+</html>
